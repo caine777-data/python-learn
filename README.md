@@ -1,6 +1,6 @@
 # PythonLearn 🐍
 
-**Conçu et réalisé par Cédric Monna** — logiciel libre sous licence MIT.
+Une application Icare & Dédale, logiciel libre sous licence MIT.
 
 Une application de bureau pour **apprendre Python pas à pas, du niveau
 débutant au niveau expert**. Chaque leçon mêle une explication claire et
